@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title></title>
+    <link rel="stylesheet" href="./assets/css/style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="./assets/js/script.js" defer></script>
+    <script src="./assets/js/sign-up.js" defer></script>
+    <script src="./assets/js/login.js" defer></script>
+  </head>
+  <body>
+    <div class="container">
+      <div class="container__buttons">
+        <button class="buttons__link active" onclick="openTab(event, 'sign-up')">Kayıt Ol</button>
+        <button class="buttons__link" onclick="openTab(event, 'login')">Giriş Yap</button>
+      </div>
+
+      <div class="container__content">
+        <form class="content__sign-up property" id="sign-up">
+          <h1>Kayıt Ol</h1>
+
+          <div class="input-area">
+            <div class="input-item">
+              <label for="input-item__firstName">İsmin:</label>
+              <input type="text" id="input-item__firstName" placeholder="İsmini gir..." minlength="2" required />
+            </div>
+
+            <div class="input-item">
+              <label for="input-item__lastName">Soyadın:</label>
+              <input type="text" id="input-item__lastName" placeholder="Soyadını gir..." minlength="2" required />
+            </div>
+          </div>
+          
+          <div class="input-item">
+            <label for="signup__username">Kullanıcı Adın:*</label>
+            <input type="text" id="signup__username" placeholder="Kullanıcı adı oluştur" maxlength="30" />
+            <span id="signupUsername"></span>
+
+            <label for="signup__password">Şifren:*</label>
+            <input type="password" id="signup__password" placeholder="Şifre oluştur" maxlength="30" />
+            <span id="signupPassword"></span>
+          </div>
+
+          <button class="sign-up-btn" onclick="signUp(event)">Kayıt Ol</button>
+        </form>
+        
+        <form class="content__login property" id="login">
+          <h1>Giriş Yap</h1>
+
+          <div class="input-box">
+            <label for="login__username">Kullanıcı Adı:</label>
+            <input type="text" id="login__username" placeholder="Kullanıcı adı" />
+            <span id="loginUser"></span>
+            
+            <label for="login__password">Şifre:</label>
+            <input type="password" id="login__password" placeholder="Şifre" />
+            <span id="loginPassword"></span>
+          </div>
+
+          <button class="login-btn" onclick="login(event)">Giriş Yap</button>
+        </form>
+
+      </div>
+    </div>
+    <div id="mesaj"></div>
+  </body>
+</html>
